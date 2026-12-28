@@ -1,0 +1,41 @@
+# Flutter / Dart tooling and build output
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+*.iml
+.idea/
+
+# Editor state (shared run/debug configs stay tracked)
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Android local configuration and generated outputs
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/gen/
+
+# Signing secrets — never commit these.
+android/key.properties
+android/**/*.jks
+android/**/*.keystore
+*.keystore
+*.jks
+
+# Operating-system and log noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Note: releases/ and web/downloads/ hold the signed APK deliverables and
+# are intentionally tracked.
